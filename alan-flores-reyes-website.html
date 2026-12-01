@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alan Gerardo Flores Reyes | International Business, Languages, Social Media</title>
+<meta name="description" content="EMU International Business junior passionate about languages and social media management.">
+<meta name="theme-color" content="#1d2123">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --char:#1d2123;
+  --char-2:#262b2e;
+  --char-3:#14171a;
+  --line:#3a4144;
+  --paper:#eef1ec;
+  --ink:#1d2123;
+  --green:#46b985;
+  --green-deep:#1a6f49;
+  --mute:#a9b2ae;
+  --mute-ink:#4f5a55;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.65;color:#ecefe9;background:var(--char);overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;letter-spacing:-0.01em}
+h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:40px}
+p{max-width:64ch}
+
+/* Sections */
+.block{padding:104px 0}
+.dark{background:var(--char);color:#ecefe9}
+.light{background:var(--paper);color:var(--ink)}
+.light p{color:var(--mute-ink)}
+.light h2,.light h3{color:var(--ink)}
+
+/* Nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(29,33,35,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-family:var(--serif);font-weight:600;font-size:1.1rem;text-decoration:none;white-space:nowrap}
+.menu{display:flex;align-items:center;gap:28px;list-style:none}
+.menu a{text-decoration:none;font-size:.95rem;color:var(--mute);transition:color .2s}
+.menu a:hover{color:#fff}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.lang-btn,.burger{font:inherit;background:transparent;color:#ecefe9;border:1px solid var(--line);border-radius:999px;cursor:pointer;transition:border-color .2s,background .2s}
+.lang-btn{padding:6px 14px;font-size:.85rem;font-weight:600;min-width:52px}
+.lang-btn:hover,.burger:hover{border-color:var(--green)}
+.burger{display:none;width:42px;height:38px;border-radius:10px;padding:0;position:relative}
+.burger span,.burger span::before,.burger span::after{content:"";position:absolute;left:11px;right:11px;height:2px;background:#ecefe9;transition:transform .25s,opacity .25s}
+.burger span{top:18px}
+.burger span::before{left:0;right:0;top:-6px}
+.burger span::after{left:0;right:0;top:6px}
+.nav.open .burger span{background:transparent}
+.nav.open .burger span::before{transform:translateY(6px) rotate(45deg)}
+.nav.open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.5fr .6fr;gap:56px;align-items:center}
+.hello{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,3vw,2rem);color:var(--green);height:1.4em;margin-bottom:12px}
+.hello span{display:inline-block;transition:opacity .5s ease}
+.hello span.fade{opacity:0}
+.hero h1{font-size:clamp(2.7rem,7.2vw,5.4rem);margin-bottom:24px}
+.lead{font-size:clamp(1.1rem,2vw,1.35rem);color:#d5dbd7;max-width:34ch;margin-bottom:36px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:48px}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:600;font-size:1rem;padding:13px 26px;border-radius:999px;border:2px solid var(--green);text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-fill{background:var(--green);color:var(--char)}
+.btn-fill:hover{background:#5ccb98;border-color:#5ccb98}
+.btn-line{background:transparent;color:#ecefe9;border-color:var(--line)}
+.btn-line:hover{border-color:var(--green);color:var(--green)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--line);padding-top:24px;max-width:760px}
+.facts dt{font-size:.85rem;color:var(--mute);margin-bottom:4px}
+.facts dd{font-size:.98rem;line-height:1.4}
+.portrait{aspect-ratio:4/5;border-radius:22px;background:var(--green);color:var(--char);display:flex;align-items:flex-end;justify-content:flex-start;padding:22px;position:relative;overflow:hidden}
+.portrait::after{content:"";position:absolute;inset:14px;border:2px solid rgba(29,33,35,.35);border-radius:14px;pointer-events:none}
+.portrait b{font-family:var(--serif);font-size:clamp(4rem,9vw,7rem);line-height:.9;letter-spacing:-.04em}
+/* To use a real photo, replace the <div class="portrait"> block with:
+   <img class="portrait" src="your-photo.jpg" alt="Alan Gerardo Flores Reyes" style="object-fit:cover"> */
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:64px}
+.about-grid p+p{margin-top:18px}
+.about-grid p{font-size:1.06rem}
+.interests h3{font-size:1.3rem;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{padding:8px 16px;border:1.5px solid var(--green-deep);border-radius:999px;font-size:.95rem;color:var(--green-deep);font-weight:600}
+
+/* Experience */
+.timeline{list-style:none;border-left:2px solid var(--line);margin-left:8px}
+.timeline li{position:relative;padding:0 0 44px 36px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-9px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--green);border:3px solid var(--char)}
+.timeline h3{font-size:1.5rem;margin-bottom:4px}
+.timeline .where{color:var(--green);font-weight:600;font-size:.98rem;margin-bottom:10px}
+.timeline p{color:#cfd6d2}
+
+/* Skills */
+.skill-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.skill-cols h3{font-size:1.35rem;margin-bottom:18px;padding-bottom:12px;border-bottom:2px solid var(--green-deep)}
+.skill-cols ul{list-style:none}
+.skill-cols li{padding:12px 0;border-bottom:1px solid #d3d9d3}
+.skill-cols li strong{display:block;color:var(--ink);font-weight:600}
+.skill-cols li span{font-size:.95rem;color:var(--mute-ink)}
+
+/* Projects */
+.project{display:grid;grid-template-columns:1fr 1.6fr;gap:40px;padding:40px 0;border-top:1px solid var(--line)}
+.project:last-child{border-bottom:1px solid var(--line)}
+.project h3{font-size:1.6rem;margin-bottom:10px}
+.project .kind{display:inline-block;color:var(--green);font-weight:600;font-size:.95rem}
+.project p{color:#cfd6d2;margin-bottom:18px}
+.project dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:.95rem}
+.project dt{color:var(--mute)}
+.project dd{color:#ecefe9}
+
+/* Contact */
+.contact{background:var(--green);color:var(--char)}
+.contact h2{color:var(--char);margin-bottom:20px}
+.contact p{color:#16241d;font-size:1.15rem;margin-bottom:32px}
+.contact .btn{background:var(--char);color:#ecefe9;border-color:var(--char)}
+.contact .btn:hover{background:#000;border-color:#000}
+.contact .btn.alt{background:transparent;color:var(--char)}
+.contact .btn.alt:hover{background:var(--char);color:#ecefe9}
+.contact .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:22px}
+.addr{font-weight:600;font-size:1.05rem}
+
+footer{background:var(--char-3);color:var(--mute);padding:28px 0;font-size:.9rem}
+
+/* Scroll reveal (only when JS is on) */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.08s}
+.js .reveal.d2{transition-delay:.16s}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:32px}
+  .portrait{order:-1;width:130px;aspect-ratio:1;padding:14px;border-radius:18px}
+  .portrait b{font-size:3.2rem}
+  .portrait::after{inset:9px}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .skill-cols{grid-template-columns:1fr;gap:36px}
+  .project{grid-template-columns:1fr;gap:12px}
+}
+@media (max-width:760px){
+  body{font-size:16.5px}
+  .block{padding:72px 0}
+  .burger{display:block}
+  .menu{position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--char);border-bottom:1px solid var(--line);padding:8px 24px 16px;display:none}
+  .nav.open .menu{display:flex}
+  .menu li{width:100%}
+  .menu a{display:block;padding:14px 0;font-size:1.05rem;border-bottom:1px solid var(--line)}
+  .menu li:last-child a{border-bottom:0}
+  .facts{grid-template-columns:1fr;gap:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .hello span{transition:none}
+  .btn:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Alan G. Flores Reyes</a>
+    <ul class="menu" id="menu">
+      <li><a href="#about" data-es="Sobre mí">About</a></li>
+      <li><a href="#experience" data-es="Experiencia">Experience</a></li>
+      <li><a href="#skills" data-es="Habilidades">Skills</a></li>
+      <li><a href="#projects" data-es="Proyectos">Projects</a></li>
+      <li><a href="#contact" data-es="Contacto">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language to Spanish">ES</button>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero dark">
+    <div class="wrap">
+      <div>
+        <p class="hello" aria-hidden="true"><span id="hello">Hello</span></p>
+        <h1>Alan Gerardo Flores Reyes</h1>
+        <p class="lead" data-es="Estudiante de tercer año de Negocios Internacionales en EMU, apasionado por los idiomas y la gestión de redes sociales.">EMU International Business junior passionate about languages and social media management.</p>
+        <div class="cta">
+          <a class="btn btn-fill" href="#projects" data-es="Ver mi trabajo">See my work</a>
+          <a class="btn btn-line" href="#contact" data-es="Contáctame">Get in touch</a>
+        </div>
+        <dl class="facts">
+          <div><dt data-es="Universidad">School</dt><dd data-es="Eastern Michigan University, College of Business">Eastern Michigan University, College of Business</dd></div>
+          <div><dt data-es="Carrera">Degree</dt><dd data-es="Licenciatura en Negocios Internacionales, Cadena de Suministro">Bachelor of International Business, Supply Chain Management</dd></div>
+          <div><dt data-es="Graduación">Graduating</dt><dd data-es="Mayo de 2028">May 2028</dd></div>
+        </dl>
+      </div>
+      <div class="portrait" role="img" aria-label="Monogram AF"><b>AF</b></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block light" id="about">
+    <div class="wrap">
+      <h2 class="reveal" data-es="Sobre mí">About me</h2>
+      <div class="about-grid">
+        <div class="reveal d1">
+          <p data-es="Soy estudiante de tercer año en Eastern Michigan University, donde estudio Negocios Internacionales con enfoque en Administración de la Cadena de Suministro. Mi interés en el marketing y mi interés en los idiomas se encuentran en un punto: comunicarse con claridad con audiencias distintas.">I'm a junior at Eastern Michigan University studying International Business with a focus on Supply Chain Management. My interest in marketing and my interest in languages meet in one place: communicating clearly with different audiences.</p>
+          <p data-es="Hablo español e inglés, y me atrae el trabajo donde se juntan el idioma, la cultura y la marca, como la interpretación, el contacto cultural, la gestión de marca y el marketing digital.">I speak Spanish and English, and I'm drawn to work where language, culture, and brand come together, such as interpreting, cultural contact, brand management, and digital marketing.</p>
+          <p data-es="En el campus ayudo a manejar las redes sociales del club de fútbol de EMU. En clase he trabajado en proyectos reales, entre ellos la mejora del sitio web de un negocio local y un análisis de marca.">On campus, I help run social media for the EMU Soccer Club. In class, I've worked on real projects, including a website improvement for a local business and a brand analysis.</p>
+        </div>
+        <div class="interests reveal d2">
+          <h3 data-es="Lo que me interesa">What I'm interested in</h3>
+          <ul class="tags">
+            <li data-es="Idiomas">Languages</li>
+            <li data-es="Interpretación">Interpreting</li>
+            <li data-es="Contacto cultural">Cultural contact</li>
+            <li data-es="Gestión de marca">Brand management</li>
+            <li data-es="Marketing digital">Digital marketing</li>
+            <li data-es="Estrategia de redes sociales">Social media strategy</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="block dark" id="experience">
+    <div class="wrap">
+      <h2 class="reveal" data-es="Experiencia">Experience</h2>
+      <ul class="timeline">
+        <li class="reveal">
+          <h3 data-es="Miembro de la junta directiva">Executive board member</h3>
+          <p class="where" data-es="Club de fútbol de EMU">EMU Soccer Club</p>
+          <p data-es="Manejo las redes sociales del club y ayudo con la difusión de eventos y la participación de los miembros.">I manage the club's social media and help with event outreach and member engagement.</p>
+        </li>
+        <li class="reveal">
+          <h3 data-es="Proyecto de sitio web para un negocio local">Website project for a local business</h3>
+          <p class="where" data-es="Proyecto de clase">Class project</p>
+          <p data-es="Trabajamos con un negocio local para ayudarle a mejorar su sitio web.">We worked with a local business to help improve its website.</p>
+        </li>
+        <li class="reveal">
+          <h3 data-es="Proyecto de análisis de marca">Brand analysis project</h3>
+          <p class="where" data-es="Clase MKTG 360">MKTG 360 class</p>
+          <p data-es="Analicé una marca como parte del curso de marketing.">I analyzed a brand as part of the marketing course.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="block light" id="skills">
+    <div class="wrap">
+      <h2 class="reveal" data-es="Habilidades">Skills</h2>
+      <div class="skill-cols">
+        <div class="reveal">
+          <h3 data-es="Marketing">Marketing</h3>
+          <ul>
+            <li><strong>Canva</strong><span data-es="Diseño gráfico y de contenido para redes">Graphic and social content design</span></li>
+            <li><strong data-es="Gestión de redes sociales">Social media management</strong><span data-es="Planificación y publicación de contenido">Planning and publishing content</span></li>
+            <li><strong>Excel</strong><span data-es="Organización y análisis de datos">Organizing and analyzing data</span></li>
+          </ul>
+        </div>
+        <div class="reveal d1">
+          <h3 data-es="Idiomas">Languages</h3>
+          <ul>
+            <li><strong data-es="Español">Spanish</strong><span data-es="Lengua materna">Native</span></li>
+            <li><strong data-es="Inglés">English</strong><span data-es="Bilingüe">Bilingual</span></li>
+          </ul>
+        </div>
+        <div class="reveal d2">
+          <h3 data-es="Formación en negocios">Business foundation</h3>
+          <ul>
+            <li><strong data-es="Negocios internacionales">International business</strong><span data-es="Licenciatura en curso, EMU">Bachelor's in progress, EMU</span></li>
+            <li><strong data-es="Cadena de suministro">Supply chain management</strong><span data-es="Área de especialización">Area of specialization</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="block dark" id="projects">
+    <div class="wrap">
+      <h2 class="reveal" data-es="Proyectos">Projects</h2>
+      <!-- To add details later: put a link, screenshot, or results line inside any <dl> below. -->
+      <article class="project reveal">
+        <div>
+          <span class="kind" data-es="Redes sociales">Social media</span>
+          <h3 data-es="Redes sociales del club de fútbol de EMU">EMU Soccer Club social media</h3>
+        </div>
+        <div>
+          <p data-es="Como miembro de la junta, manejo la presencia del club en redes sociales y apoyo la difusión de eventos y la participación de los miembros.">As a board member, I manage the club's social media presence and support event outreach and member engagement.</p>
+          <dl>
+            <dt data-es="Mi rol">My role</dt><dd data-es="Gestión de redes sociales">Social media management</dd>
+            <dt data-es="Enfoque">Focus</dt><dd data-es="Eventos y participación de miembros">Events and member engagement</dd>
+          </dl>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div>
+          <span class="kind" data-es="Sitio web">Website</span>
+          <h3 data-es="Mejora del sitio web de un negocio local">Local business website improvement</h3>
+        </div>
+        <div>
+          <p data-es="En un proyecto de clase, trabajamos con un negocio local para ayudarle a mejorar su sitio web.">In a class project, we worked with a local business to help improve its website.</p>
+          <dl>
+            <dt data-es="Tipo">Type</dt><dd data-es="Proyecto de clase en equipo con un cliente real">Team class project with a real client</dd>
+            <dt data-es="Enfoque">Focus</dt><dd data-es="Experiencia del sitio web">Website experience</dd>
+          </dl>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div>
+          <span class="kind" data-es="Estrategia de marca">Brand strategy</span>
+          <h3 data-es="Análisis de marca, MKTG 360">Brand analysis, MKTG 360</h3>
+        </div>
+        <div>
+          <p data-es="Un análisis de marca realizado para el curso MKTG 360.">A brand analysis completed for the MKTG 360 course.</p>
+          <dl>
+            <dt data-es="Tipo">Type</dt><dd data-es="Proyecto del curso">Course project</dd>
+            <dt data-es="Enfoque">Focus</dt><dd data-es="Análisis de marca">Brand analysis</dd>
+          </dl>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block contact" id="contact">
+    <div class="wrap">
+      <h2 class="reveal" data-es="Hablemos">Let's talk</h2>
+      <p class="reveal d1" data-es="Si quieres hablar de marketing, idiomas o trabajar juntos, escríbeme un correo o encuéntrame en LinkedIn.">If you'd like to talk about marketing, languages, or working together, send me an email or find me on LinkedIn.</p>
+      <div class="row reveal d2">
+        <a class="btn" href="mailto:afloresr@emich.edu" data-es="Enviar correo">Email me</a>
+        <a class="btn alt" href="https://www.linkedin.com/in/alan-gerardo-flores-reyes-3578b8382/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button class="btn alt" id="copyBtn" type="button" data-es="Copiar correo">Copy email</button>
+      </div>
+      <p class="addr reveal d2">afloresr@emich.edu</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Alan Gerardo Flores Reyes</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var html = document.documentElement;
+  var lang = 'en';
+  var langBtn = document.getElementById('langBtn');
+  var hello = document.getElementById('hello');
+  var translatable = document.querySelectorAll('[data-es]');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  translatable.forEach(function(el){ el.setAttribute('data-en', el.textContent); });
+
+  function setLang(l){
+    lang = l;
+    translatable.forEach(function(el){
+      el.textContent = (l === 'es') ? el.getAttribute('data-es') : el.getAttribute('data-en');
+    });
+    html.lang = l;
+    langBtn.textContent = (l === 'es') ? 'EN' : 'ES';
+    langBtn.setAttribute('aria-label', l === 'es' ? 'Cambiar idioma a inglés' : 'Switch language to Spanish');
+    try { localStorage.setItem('lang', l); } catch(e){}
+  }
+
+  langBtn.addEventListener('click', function(){ setLang(lang === 'en' ? 'es' : 'en'); });
+  try { if (localStorage.getItem('lang') === 'es') setLang('es'); } catch(e){}
+
+  /* Hero greeting alternates between the two languages */
+  if (!reduce) {
+    var words = ['Hello', 'Hola'], i = 0;
+    setInterval(function(){
+      hello.classList.add('fade');
+      setTimeout(function(){
+        i = (i + 1) % words.length;
+        hello.textContent = words[i];
+        hello.classList.remove('fade');
+      }, 500);
+    }, 3200);
+  }
+
+  /* Mobile menu */
+  var nav = document.getElementById('nav');
+  var burger = document.getElementById('burger');
+  function closeMenu(){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); burger.setAttribute('aria-label','Open menu'); }
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  document.querySelectorAll('#menu a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeMenu(); });
+
+  /* Copy email */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var email = 'afloresr@emich.edu';
+    function done(){
+      copyBtn.textContent = lang === 'es' ? 'Copiado' : 'Copied';
+      setTimeout(function(){ setLang(lang); }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done, function(){ window.location.href = 'mailto:' + email; });
+    } else {
+      window.location.href = 'mailto:' + email;
+    }
+  });
+
+  /* Scroll reveal */
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
